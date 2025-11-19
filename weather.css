@@ -1,0 +1,107 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #78aaff, #9ec5ff);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 10px;
+}
+
+/* Title */
+.title {
+    font-size: 32px;
+    color: white;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Search Box */
+.search-box {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    width: 100%;
+    max-width: 450px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    width: 70%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 16px;
+    outline: none;
+}
+
+.search-box button {
+    padding: 12px 18px;
+    background-color: #1b4dff;
+    border: none;
+    border-radius: 10px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+
+.search-box button:hover {
+    background-color: #0633c7;
+}
+
+/* Current Weather Card */
+.weather-card {
+    width: 100%;
+    max-width: 480px;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    color: white;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Subtitle */
+.sub-title {
+    margin-top: 10px;
+    color: white;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Forecast Grid */
+.forecast-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 15px;
+    width: 100%;
+    max-width: 600px;
+    justify-items: center;
+}
+
+/* Forecast Cards */
+.forecast-wrapper .forecast-card {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.25);
+    padding: 15px;
+    border-radius: 15px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    color: white;
+    text-align: center;
+    transition: transform 0.25s ease;
+}
+
+.forecast-card:hover {
+    transform: translateY(-6px);
+}
